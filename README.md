@@ -23,7 +23,12 @@ npm run lint
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
 
-### whk
+### whk 5.22
 ### mxy
+<<<<<<< HEAD
 
 ### WYJ
+=======
+### wyj
+### jhbbb
+>>>>>>> ea56215cce5dc5536d79b6072565344ffca7fa74
